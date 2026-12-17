@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003535-A914-EHSNumbersHaveNaturalDensityOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b098706f1053c566d7101e55916f2dd17005ddd9825fd4700631d6e163fff5cd",
+      "source": {
+        "revision": "2d29ee2b8055e9366b593f4b7f9e054c837f0e1f",
+        "path": "README.md",
+        "sha256": "63ff3f7750eec97ac509c405d39e85da27cf59f2012d5e0c982cf0d1cf7844db",
+        "authors": [
+          "Paul Erdős",
+          "G. E. Hardy",
+          "M. V. Subbarao"
+        ],
+        "locator": "Page 557, Section 3, Problem B, final paragraph asserting the belief that the asymptotic density exists and is unity.",
+        "prior_credit": "Hardy and Subbarao state the density-one conjecture in Problem B and report Erdős’s agreement. The appendix quotes his July 29, 1993 letter."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $S$ be the set of positive integers $m$ for which there is a prime $p$ with $p\\mid(m!+1)$ and $p\\not\\equiv 1\\pmod m$.\n\nHardy and Subbarao conjectured that the natural density of EHS numbers is one. Does the following equality hold?\n\n$$\n\\lim_{x\\to\\infty}\\frac{\\lvert S\\cap[1,x]\\rvert}{x}=1\n$$",
+          "title": "The natural-density-one conjecture for EHS numbers (Erdős Problem 1074)",
+          "value": "The target tests the proposed value of one and therefore captures the claim that EHS numbers occupy asymptotically all positive integers."
+        },
+        "zh": {
+          "statement": "设 $S$ 为满足下述条件的正整数 $m$ 的集合。存在素数 $p$，使得 $p\\mid(m!+1)$ 且 $p\\not\\equiv 1\\pmod m$。\n\nHardy 和 Subbarao 猜想 EHS 数的自然密度为一。以下等式是否成立？\n\n$$\n\\lim_{x\\to\\infty}\\frac{\\lvert S\\cap[1,x]\\rvert}{x}=1\n$$",
+          "title": "EHS 数的自然密度为一猜想（埃尔德什第 1074 题）",
+          "value": "此目标检验密度是否为一，精确表述 EHS 数在正整数中所占比例趋于一的猜想。"
+        }
+      }
+    }
+  }
 }
