@@ -1,3 +1,25 @@
+# The natural-density-one conjecture for EHS numbers (Erdős Problem 1074)
+
+## Original statement
+
+Let $S$ be the set of positive integers $m$ for which there is a prime $p$ with $p\mid(m!+1)$ and $p\not\equiv 1\pmod m$.
+
+Hardy and Subbarao conjectured that the natural density of EHS numbers is one. Does the following equality hold?
+
+$$
+\lim_{x\to\infty}\frac{\lvert S\cap[1,x]\rvert}{x}=1
+$$
+
+## Source or original work
+
+Section 3, Problem B, in Hardy and Subbarao’s 2002 paper A Modified Problem of Pillai and Some Related Questions. The question arose in discussions with Paul Erdős. The final paragraph records the conjectured value.
+
+## Definitions and assumptions
+
+The limit is taken through positive integer cutoffs $x$. The interval $[1,x]$ includes both endpoints.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
